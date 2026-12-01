@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" fill="none">
+  <defs>
+    <pattern id="scribble" width="145" height="145" patternUnits="userSpaceOnUse">
+      <rect width="145" height="145" fill="#24103E" fill-opacity=".72"/>
+      <g stroke-linecap="round" stroke-linejoin="round">
+        <path d="M-18 35 12 8l15 34 26-27 16 41 30-38 17 31 24-24 23 38 23-27" stroke="#D8C1FF" stroke-width="3" stroke-opacity=".78"/>
+        <path d="M-22 83 4 112l18-40 20 52 23-44 17 38 26-50 20 42 27-32 21 44 24-39" stroke="#A776EA" stroke-width="4" stroke-opacity=".74"/>
+        <path d="M-20 126 17 96l19 31 25-30 20 36 27-31 21 28 26-40 24 34 24-27" stroke="#EB86D3" stroke-width="2.2" stroke-opacity=".7"/>
+        <path d="M28-18 46 17 70-12l18 35 27-31 16 35 23-21 20 31" stroke="#F3E9FF" stroke-width="2" stroke-opacity=".56"/>
+      </g>
+    </pattern>
+    <linearGradient id="wash" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#F5ECFF"/><stop offset=".35" stop-color="#B886FF"/><stop offset=".72" stop-color="#7B4AC8"/><stop offset="1" stop-color="#ED8CD7"/></linearGradient>
+  </defs>
+  <!-- Four independent edge bands. The center is intentionally untouched. -->
+  <rect x="0" y="0" width="1000" height="155" fill="url(#scribble)"/>
+  <rect x="0" y="845" width="1000" height="155" fill="url(#scribble)"/>
+  <rect x="0" y="155" width="155" height="690" fill="url(#scribble)"/>
+  <rect x="845" y="155" width="155" height="690" fill="url(#scribble)"/>
+  <rect x="0" y="0" width="1000" height="42" fill="url(#wash)" fill-opacity=".22"/>
+  <rect x="0" y="958" width="1000" height="42" fill="url(#wash)" fill-opacity=".22"/>
+  <rect x="0" y="42" width="42" height="916" fill="url(#wash)" fill-opacity=".22"/>
+  <rect x="958" y="42" width="42" height="916" fill="url(#wash)" fill-opacity=".22"/>
+  <path d="M0 118H1000M0 882H1000M118 0V1000M882 0V1000" stroke="#E9D8FF" stroke-width="4" stroke-opacity=".44"/>
+  <g stroke="#F8F0FF" stroke-width="2.4" stroke-opacity=".62" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M0 96 35 122 62 80 91 110 121 69 150 99 181 56 208 90"/>
+    <path d="M792 90 821 55 850 97 879 65 909 109 939 73 970 114 1000 86"/>
+    <path d="M0 912 32 880 62 924 93 887 126 930 154 892 188 938 221 900"/>
+    <path d="M786 910 820 874 849 923 880 886 913 935 943 893 972 929 1000 902"/>
+  </g>
+  <g fill="#F4A0D9"><circle cx="38" cy="44" r="5"/><circle cx="963" cy="53" r="5"/><circle cx="47" cy="956" r="5"/><circle cx="956" cy="947" r="5"/></g>
+</svg>
