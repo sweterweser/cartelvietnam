@@ -18,3 +18,34 @@ body{background:radial-gradient(ellipse 42% 52% at 8% 8%,#bd78ff9e 0%,transparen
 .city-tabs{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 14px}.city-tab{border:1px solid var(--line);background:#ffffff08;color:var(--muted);border-radius:999px;padding:8px 14px;cursor:pointer;font:600 12px 'Manrope',sans-serif}.city-tab:hover,.city-tab.active{border-color:var(--lavender);background:#d8c6ff1a;color:var(--ink)}
 .brand-mark{border-radius:50%;background:#211d20 url('ac-logo.webp') center/78% no-repeat!important;transform:none!important;box-shadow:0 0 0 5px #e8d6ff14,0 0 24px #b177ff76!important}.brand-mark svg{display:none!important}footer span:first-child{display:inline-flex;align-items:center;gap:8px}footer span:first-child:before{content:"";display:inline-block;width:22px;height:22px;border-radius:50%;background:#211d20 url('ac-logo.webp') center/78% no-repeat;border:1px solid #d8c6ff88}
 .coin strong{display:block;margin-top:8px;color:#f0dfff;font:600 11px 'DM Mono',monospace;white-space:nowrap}.payment-head{display:flex;justify-content:space-between;gap:12px;align-items:center}.payment-timer{color:#ffd37c;font:600 11px 'DM Mono',monospace;text-align:right}.payment-timer.expired{color:#ff8c9c}.payment-amount{display:flex;justify-content:space-between;align-items:baseline;margin:14px 0 4px;padding:10px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.payment-amount span{color:var(--muted);font-size:12px}.payment-amount strong{font:700 20px 'Space Grotesk',sans-serif}.payment-actions{display:flex;gap:8px;margin:12px 0}.payment-actions button{flex:1;justify-content:center;text-align:center;padding:10px 8px;font-size:11px}.wallet-box small{display:block}.wallet-box button:disabled{opacity:.45;pointer-events:none}.modal{overflow-y:auto;overscroll-behavior:contain}.modal-card{margin:18px auto;max-height:calc(100dvh - 36px);overflow-y:auto}@media(max-width:480px){.payment-head{align-items:flex-start;flex-direction:column}.payment-timer{text-align:left}.modal{padding:10px}.modal-card{margin:10px auto;max-height:calc(100dvh - 20px);padding:20px}}
+
+/* Mobile polish */
+html,body{max-width:100%;overflow-x:hidden}
+@media(max-width:600px){
+  body{font-size:14px;line-height:1.45}
+  .topbar{padding:14px 16px;gap:12px}
+  .wordmark{font-size:13px;letter-spacing:.1em}
+  .wordmark small{font-size:7px;letter-spacing:.14em}
+  .top-actions{gap:6px}.lang-btn,.cart-pill{padding:8px 10px}
+  .hero{margin:34px auto 64px;padding:0 18px}
+  .hero h1{font-size:clamp(42px,14vw,68px);line-height:.94;letter-spacing:-.065em;margin:18px 0 16px}
+  .hero:after,.hero:before{opacity:.35;transform:scale(.65);transform-origin:top right}
+  .hero p{font-size:14px;margin-top:18px;max-width:330px}
+  .hero-actions{display:grid;grid-template-columns:1fr;gap:9px;margin:24px 0}
+  .primary,.ghost{width:100%;justify-content:center;text-align:center}
+  .hero-meta{font-size:10px;gap:6px}
+  .ticker{font-size:9px;letter-spacing:.1em}
+  .shop,.reviews{margin:64px auto;padding:0 16px}
+  .section-head{display:block;margin-bottom:18px}.section-head h2{font-size:30px;margin-bottom:8px}
+  .city-tabs{gap:6px}.city-tab{padding:7px 10px;font-size:11px}
+  .product-grid{grid-template-columns:1fr 1fr;gap:8px}
+  .product{min-height:270px;padding:10px;border-radius:12px}
+  .product-art{height:105px}.product h3{font-size:14px;margin:10px 0 4px}.product p{font-size:11px;min-height:44px}
+  .variant-label{font-size:9px}.variant-select{font-size:11px;padding:7px 5px}
+  .price{font-size:15px}.add{padding:7px 8px;font-size:11px}
+  .review{padding:14px}.review p{font-size:13px}.review-meta{font-size:9px}
+  footer{margin-top:70px;padding:20px 16px;gap:14px;align-items:flex-start;flex-direction:column;font-size:9px}
+  .cart-drawer{padding:18px 16px}.drawer-head h2,.modal-card h2{font-size:29px}
+  .modal-card{width:100%;padding:18px}.coin-grid{grid-template-columns:repeat(2,1fr);gap:7px;margin:16px 0}.coin{padding:11px 5px}.coin strong{font-size:10px;white-space:normal}
+  .wallet-box{font-size:12px}.wallet-box code{font-size:11px;line-height:1.4}
+}
